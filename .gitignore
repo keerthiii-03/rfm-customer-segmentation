@@ -1,3 +1,7 @@
 venv/
-data/
+data/*.xlsx
+data/*.csv
+data/*.zip
+results_demo/
 __pycache__/
+.DS_Store

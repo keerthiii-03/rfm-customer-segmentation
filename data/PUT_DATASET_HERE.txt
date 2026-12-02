@@ -1,0 +1,6 @@
+Put your transactions file (.csv or .xlsx) in this folder, for example:
+  Online Retail.xlsx   (UCI: https://archive.ics.uci.edu/dataset/352/online+retail)
+  data.csv             (Kaggle: https://www.kaggle.com/datasets/carrie1/ecommerce-data)
+
+Then run, from the project folder:
+  python rfm_segmentation.py --input "data/Online Retail.xlsx"
